@@ -2,8 +2,16 @@
 
 [![Podlite](https://github.com/podlite/podlite-specs/blob/main/assets/bigtitle-social-logo.png)](https://podlite.org)
 
+</div>
 
-🌟 Podlite is a lightweight block-based markup language designed for flexibility and ease of use 🌟
+<p align="center">
+<a href="https://podlite.org/desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-desktop-dark.png"><img src="assets/tile-desktop-light.png" width="380" alt="Podlite Desktop: write on the left, see it rendered on the right. Windows, macOS, Linux."></picture></a>
+<a href="https://podlite.org/web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-web-dark.png"><img src="assets/tile-web-light.png" width="380" alt="Podlite Web: turn a folder of Podlite files into a static site, like podlite.org."></picture></a>
+<a href="https://podlite.org/for-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-agents-dark.png"><img src="assets/tile-agents-light.png" width="380" alt="For agents: structured markup your AI agent can read, write and check."></picture></a>
+<a href="https://podlite.org/cli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-cli-dark.png"><img src="assets/tile-cli-light.png" width="380" alt="Podlite CLI: convert, render and query Podlite from the terminal."></picture></a>
+</p>
+
+<div align="center">
 
 <table border=0><tr><td valign=top><div align="center">
 
@@ -52,7 +60,7 @@
      - [Mac App](https://apps.apple.com/us/app/podlite/id1526511053)
 </td><td valign=top><div align="center">
 
-##### online resurces
+##### online resources
 
  </div>
 
@@ -65,5 +73,10 @@
 
 </td></tr></table>
 
-
 </div>
+
+### News
+
+Podlite also works with AI agents: an agent writes the document, and `podlite lint` shows where its structure breaks. [Use with an agent →](https://podlite.org/for-agents)
+
+🎉 **Podlite 3.0** includes tests alongside the rules they check. [Read the release announcement →](https://podlite.org/2026/11/5/1/coming-in-podlite-3-0-a-specification-that-tests-itself)
