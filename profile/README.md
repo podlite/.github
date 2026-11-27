@@ -79,4 +79,4 @@
 
 Podlite also works with AI agents: an agent writes the document, and `podlite lint` shows where its structure breaks. [Use with an agent →](https://podlite.org/for-agents)
 
-🎉 **Podlite 3.0** includes tests alongside the rules they check. [Read the release announcement →](https://podlite.org/2026/11/5/1/coming-in-podlite-3-0-a-specification-that-tests-itself)
+🎉 **Podlite 3.0** includes tests alongside the rules they check. [Read the release announcement →](https://podlite.org/2026/11/27/1/podlite-3-0-released)
